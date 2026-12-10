@@ -1,0 +1,6 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/regional-war-memorial-cenotaph> a poiesis:EngineeredArtefact ;
+    dct:title "Regional war memorial cenotaph" ;
+    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/regional-war-memorial-cenotaph#artefact> .
