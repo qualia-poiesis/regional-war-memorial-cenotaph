@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 58240,
-    "path": "\\\\?\\C:\\github\\poiesis\\regional-war-memorial-cenotaph\\dist\\regional-war-memorial-cenotaph.10d",
+    "path": "\\/?/<workspace>/poiesis\\regional-war-memorial-cenotaph/dist\\regional-war-memorial-cenotaph.10d",
     "sha256": "f4758e39f74bc732a55b392adb12ef0549424affc8c8b7793ec7e5534bfe0fd9"
   },
   "textures": {
