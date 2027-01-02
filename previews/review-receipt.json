@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 67840,
-    "path": "\\\\?\\C:\\github\\poiesis\\regional-war-memorial-cenotaph\\dist\\regional-war-memorial-cenotaph.10d",
+    "path": "regional-war-memorial-cenotaph/dist/regional-war-memorial-cenotaph.10d",
     "sha256": "a99c17529060ed4676ba1285efb4a69ccc4889eec0a968be559f97d7e7a397eb"
   },
   "textures": {
     "asset_key": "outputs/regional-war-memorial-cenotaph.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\regional-war-memorial-cenotaph\\dist\\regional-war-memorial-cenotaph.hmc",
+    "hmc_path": "regional-war-memorial-cenotaph/dist/regional-war-memorial-cenotaph.hmc",
     "hmc_sha256": "56965fb8ca93bf1f5c9529a856c4330a66fc411f792edfaf6bd6ea836ae6c41b",
     "requested": 0,
     "resident": 0
