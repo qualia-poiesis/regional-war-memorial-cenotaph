@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 27.043792724609375,
     "screen_space_ao_available": true,
@@ -52,24 +52,29 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 2848,
-    "vertex_count": 1462,
+    "triangle_count": 3424,
+    "vertex_count": 1750,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 58240,
-    "path": "\\/?/<workspace>/poiesis\\regional-war-memorial-cenotaph/dist\\regional-war-memorial-cenotaph.10d",
-    "sha256": "f4758e39f74bc732a55b392adb12ef0549424affc8c8b7793ec7e5534bfe0fd9"
+    "bytes": 67840,
+    "path": "\\\\?\\C:\\github\\poiesis\\regional-war-memorial-cenotaph\\dist\\regional-war-memorial-cenotaph.10d",
+    "sha256": "a99c17529060ed4676ba1285efb4a69ccc4889eec0a968be559f97d7e7a397eb"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/regional-war-memorial-cenotaph.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\regional-war-memorial-cenotaph\\dist\\regional-war-memorial-cenotaph.hmc",
+    "hmc_sha256": "56965fb8ca93bf1f5c9529a856c4330a66fc411f792edfaf6bd6ea836ae6c41b",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 262667,
+      "bytes": 690314,
       "camera_distance_applied": 27.043792724609375,
       "camera_distance_requested": 27.043792724609375,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "d2dd977eb19eff94210b319fbd0179644dfca8d2f66020350282859d0da15b0a",
-      "width": 2048
+      "height": 768,
+      "sha256": "e4a82d0bbcc1b7de3f18f4c10fd2752072197439a81722961d63312b0ba6cc03",
+      "width": 768
     },
     {
-      "bytes": 198432,
+      "bytes": 674994,
       "camera_distance_applied": 27.043792724609375,
       "camera_distance_requested": 27.043792724609375,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "a22718e05564a5b4b3186cff0fcdfa6ab8e0a28d9420798672f6ebb402497f33",
-      "width": 2048
+      "height": 768,
+      "sha256": "b07ec98f43cdd14dc7e09af184288053b4db4fb482771271d8f352f0dc733733",
+      "width": 768
     },
     {
-      "bytes": 209084,
+      "bytes": 678369,
       "camera_distance_applied": 27.043792724609375,
       "camera_distance_requested": 27.043792724609375,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "93bb07907f7932222658a661c6ccb9e64f94fb3debc1bbcc469ee64ca2f9fec4",
-      "width": 2048
+      "height": 768,
+      "sha256": "c59593c71b7c05811d20075768efab442e6257c783a71f0281522c13152057bf",
+      "width": 768
     }
   ]
 }
